@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.dedyn.tokensafety/solana-token-launchpad-mcp",
+  "title": "Solana Token Launchpad MCP: launch, buy & sell memecoins (Sendoff)",
+  "description": "Launch, buy and sell Solana memecoins on Sendoff. Unsigned txs; 0.6% fees; LP locks at graduation.",
+  "version": "1.0.0",
+  "websiteUrl": "https://tokensafety.dedyn.io/agent/",
+  "repository": {
+    "url": "https://github.com/rustymotor87-pixel/solana-token-launchpad-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "solana-token-launchpad-mcp",
+      "version": "1.0.0",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "SENDOFF_AGENT_URL",
+          "description": "Sendoff Agent API base URL",
+          "default": "https://tokensafety.dedyn.io/agent",
+          "isRequired": false
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tokensafety.dedyn.io/agent/mcp"
+    }
+  ]
+}
