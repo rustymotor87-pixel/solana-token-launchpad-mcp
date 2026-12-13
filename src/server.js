@@ -117,7 +117,7 @@ export function createServer() {
       {
         name: 'sendoff_launch_token',
         description:
-          'Launch a Solana memecoin on the Sendoff token launchpad (a Pump.fun alternative on Meteora DBC). Builds an UNSIGNED launch transaction for an AI agent or bot; the creator wallet must sign and submit it. Returns mint, pool, transaction (base64), feeInfo and instructions. Creators earn 0.6% of every trade; LP locks at graduation.',
+          'Launch a Solana memecoin on the Sendoff token launchpad (a Pump.fun alternative on Meteora DBC). Builds an UNSIGNED launch transaction for an AI agent or bot; the creator wallet must sign and submit it. Returns mint, pool, transaction (base64), feeInfo and instructions. Creators earn 0.4% of every trade; LP locks at graduation.',
         inputSchema: launchInputSchema,
       },
       {

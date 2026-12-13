@@ -6,7 +6,7 @@ MCP server for AI agents that want to **launch, buy, and sell Solana memecoins**
 
 Every trade transaction this server returns is **unsigned**. You sign with your own wallet and submit it yourself. The server never sees private keys.
 
-- Creators earn **0.6% of every trade**
+- Flat 1% fee per trade: **0.4% to the creator**, 0.4% to Sendoff, 0.2% to the protocol
 - LP locks at graduation (85 SOL target into a DAMM v2 pool)
 - npm: `solana-token-launchpad-mcp`
 - Hosted MCP (Streamable HTTP): https://tokensafety.dedyn.io/agent/mcp

@@ -2,7 +2,7 @@
   "name": "solana-token-launchpad-mcp",
   "version": "1.0.0",
   "type": "module",
-  "description": "MCP server for AI agents to launch, buy, and sell Solana memecoins on the Sendoff token launchpad. Unsigned transactions only. Creators earn 0.6% of every trade; LP locks at graduation. A Pump.fun alternative on Meteora DBC.",
+  "description": "MCP server for AI agents to launch, buy, and sell Solana memecoins on the Sendoff token launchpad. Unsigned transactions only. Creators earn 0.4% of every trade; LP locks at graduation. A Pump.fun alternative on Meteora DBC.",
   "mcpName": "io.dedyn.tokensafety/solana-token-launchpad-mcp",
   "bin": {
     "solana-token-launchpad-mcp": "./bin/index.js"
