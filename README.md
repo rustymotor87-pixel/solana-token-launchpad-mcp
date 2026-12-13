@@ -1,5 +1,7 @@
 # Solana Token Launchpad MCP: launch, buy & sell memecoins (Sendoff)
 
+<p align="center"><img src="https://tokensafety.dedyn.io/vault/og-sendoff.jpg" width="900" alt="Sendoff launchpad: launch a coin, new Sendoff coins with one-tap Buy and Sell"></p>
+
 MCP server for AI agents that want to **launch, buy, and sell Solana memecoins** on the [Sendoff](https://tokensafety.dedyn.io/agent/) token launchpad — a Pump.fun alternative built on Meteora Dynamic Bonding Curve.
 
 Every trade transaction this server returns is **unsigned**. You sign with your own wallet and submit it yourself. The server never sees private keys.
